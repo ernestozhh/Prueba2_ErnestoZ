@@ -1,0 +1,9 @@
+*.class
+build/
+dist/
+nbproject/private/
+data/
+.DS_Store
+.idea/
+*.iml
+

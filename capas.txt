@@ -1,0 +1,15 @@
+Diagrama de Capas (ASCII):
+
+Presentacion (Main consola)
+       |
+       v
+LogicaNegocio (Services + validaciones)
+       |
+       v
+AccesoDatos (DAOs)
+       |
+       v
+Archivos data/usuarios.txt, accesos.txt
+
+No acceso directo Presentacion -> AccesoDatos.
+
